@@ -164,17 +164,6 @@ Pune District, Maharashtra, India · Remote · Internship
 
 ---
 
-## 🎓 EDUCATION
-
-- **Bachelor of Engineering (BE) – Computer Science**  
-  Savitribai Phule Pune University
-- **HSC – Science**  
-  R. R. Shinde & Sadhana Jr College
-- **SSC**  
-  Sadhana English Medium School
-
----
-
 ## 🌈 SOFT SKILLS & LEADERSHIP
 
 - Leadership and team management
@@ -216,17 +205,6 @@ Pune District, Maharashtra, India · Remote · Internship
 - 🚀 Innovation and startup projects
 
 **Let's connect and create something amazing together!**
-
-</div>
-
----
-
-## 📈 GITHUB STATS
-
-<div align="center">
-
-![GitHub followers](https://img.shields.io/github/followers/focsm?style=social)
-![GitHub User's stars](https://img.shields.io/github/stars/focsm?style=social)
 
 </div>
 

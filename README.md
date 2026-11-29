@@ -1,7 +1,7 @@
 <!-- ANIMATED HEADER -->
 <div align="center">
-  
-  ![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&duration=4000&pause=1000&color=00D9FF&center=true&vCenter=true&width=800&lines=Welcome+to+Mohit+Pathak's+Profile+🚀;Software+Consultant+%26+Operations+Executive;Technical+Trainer+%7C+Product+Management+Expert;Building+Solutions%2C+Mentoring+Minds+%E2%9C%A8)
+
+![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&duration=4000&pause=1000&color=00D9FF&center=true&vCenter=true&width=800&lines=Welcome+to+Mohit+Pathak's+Profile+🚀;Co-Founder+%26+COO;Leadership+%26+Operations;Training+%26+Mentoring;Building+Solutions+%26+Impact)
 
 </div>
 
@@ -14,17 +14,18 @@
 <td width="50%">
 
 **🎯 Current Role**
-- Software Consultant & Operation Executive @ SkillEcted
-- Based in Pune, Maharashtra 🇮🇳
+- Co-Founder & COO
+- Based in Maharashtra, India
 
 **📊 Impact Metrics**
 - 5000+ Students & Professionals Trained ⭐
-- 3+ Years in Tech & Training 🏆
+- 4+ Years in Tech, Training & Operations 🏆
 - 10+ Technologies Mastered 💻
 
 **💼 Specialization**
+- Operations & Business Leadership
 - Product Management & Strategy
-- Team Leadership & Operations
+- Training & Team Development
 - Software Consulting & Delivery
 
 </td>
@@ -33,11 +34,9 @@
 **🔗 Connect With Me**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohit-pathak-45317021b)
-[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mohit.pathak@example.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://mohitpathak.vercel.app/)
 
-
-
-**📍 Location:** Pune Division, Maharashtra, India
+**📍 Location:** Maharashtra, India
 
 </td>
 </tr>
@@ -47,17 +46,68 @@
 
 ## 🌟 PROFESSIONAL JOURNEY
 
-┌─────────────────────────────────────────────────────────────────┐ │ CAREER TIMELINE │ └─────────────────────────────────────────────────────────────────┘
+### **Co-Founder & COO**
+**Nov 2026 – Present · 1 mo**  
+Maharashtra, India
 
-🔹 JAN 2026 ➜ PRESENT ⭐ SOFTWARE CONSULTANT & OPERATION EXECUTIVE └─ Company: SkillEcted | Location: Pune | Mode: Full-time └─ Leading consulting & operations initiatives └─ Managing cross-functional teams for product delivery └─ Recognized for excellence in operations
+- Leadership
+- Operational Planning
+- Strategic growth and organizational operations
 
-🔹 JUN 2024 ➜ MAY 2025 📱 SDE & TRAINING EXECUTIVE └─ Company: Black Orange Talent | Location: Pune | Mode: Full-time └─ Arduino-based robotics & automation solutions └─ Python scripting & web interface development └─ Training delivery to teams & clients
+### **Head of Operations — SkillEcted**
+**Sep 2026 – Nov 2026 · 3 mos**  
+Pune District, Maharashtra, India
 
-🔹 MAY 2025 ➜ DEC 2025 🧪 SOFTWARE TESTING INTERNSHIP └─ Company: QSpiders Institute | Mode: Part-time └─ Manual, Ad-hoc & Integration Testing └─ Test Case Design & JIRA defect tracking └─ API Testing & SQL data validation
+- Leadership
+- Client Relations
+- Operations management and business execution
 
-🔹 JUL 2022 ➜ DEC 2025 🎓 INSTRUCTOR & MANAGEMENT EXECUTIVE └─ Company: Sunshine Academy | Mode: Part-time └─ Mathematics & STEM instruction └─ Soft skills & personality development training └─ Team leadership in academic environment
+### **Training & Operation Manager — SkillEcted**
+**Jun 2026 – Aug 2026 · 3 mos**  
+Pune City, Maharashtra, India
 
-Code
+- Employment Training
+- Operational Execution
+- Cross-functional team coordination
+
+### **Software Consultant & Operation Executive — SkillEcted**
+**Sep 2025 – May 2026 · 9 mos**  
+Pune District, Maharashtra, India
+
+- Team Leadership
+- Management
+- Consulting and operations support
+
+### **Instructor & Management Executive — Sunshine Academy**
+**Jul 2022 – Dec 2025 · 3 yrs 6 mos**  
+Pune District, Maharashtra, India · Part-time
+
+- Delivered soft skills and communication training
+- Conducted interview preparation and personality development sessions
+- Managed batch scheduling and faculty coordination
+- Handled student management and academic operations
+- Supported marketing and lead engagement activities
+- Coordinated teams for smooth execution
+- Demonstrated leadership, communication, and problem-solving skills
+- Mathematics and team leadership
+
+### **SDE & Training Executive — Black Orange Talent**
+**Jun 2024 – May 2025 · 1 yr**  
+Pune District, Maharashtra, India · Full-time
+
+- Software development and technical training
+- Team building and leadership
+- Arduino-based robotics and automation solutions
+- Python scripting and web interface development
+- Training delivery for teams and clients
+
+### **Cloud Engineer — Amazon Web Services (AWS)**
+**Dec 2022 – Jul 2023 · 8 mos**  
+Pune District, Maharashtra, India · Remote · Internship
+
+- Continuous Integration and Continuous Delivery (CI/CD)
+- Cloud Services
+- AWS cloud engineering fundamentals
 
 ---
 
@@ -80,35 +130,15 @@ Code
 
 ### 🛠️ **Technology Stack**
 
-┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓ ┃ FRONT-END TECHNOLOGIES ┃ ┣━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┫ ┃ HTML5 • CSS3 • JavaScript • React • Responsive Design ┃ ┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
-
-┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓ ┃ BACK-END & DATABASES ┃ ┣━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┫ ┃ Java • Python • SQL • PostgreSQL • Data Validation ┃ ┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
-
-┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓ ┃ TESTING & QUALITY ASSURANCE ┃ ┣━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┫ ┃ Manual Testing • Ad-hoc Testing • Integration Testing ┃ ┃ JIRA • Postman • Test Case Design • SDLC/STLC ┃ ┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
-
-┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓ ┃ CLOUD & DEVOPS PLATFORMS ┃ ┣━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┫ ┃ AWS Cloud Services • CI/CD Pipelines • Git & GitHub ┃ ┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
-
-┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓ ┃ TOOLS & PRODUCTIVITY PLATFORMS ┃ ┣━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┫ ┃ Power BI • Advanced Excel • Notion • Productboard ┃ ┃ Arduino IDE • Miro • Figma ┃ ┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
-
-Code
+- **Front-End:** HTML5 · CSS3 · JavaScript · React · Responsive Design
+- **Back-End & Databases:** Java · Python · SQL · PostgreSQL · Data Validation
+- **Testing & QA:** Manual Testing · Ad-hoc Testing · Integration Testing · JIRA · Postman · Test Case Design
+- **Cloud & DevOps:** AWS Cloud Services · CI/CD Pipelines · Git · GitHub
+- **Tools & Productivity:** Power BI · Advanced Excel · Notion · Productboard · Arduino IDE · Miro · Figma
 
 ---
 
 ## 🤖 AI & MODERN TOOLS EXPERTISE
-
-### 🎯 **Product Management AI Tools**
-
-╔════════════════════════════════════════════════════════════╗ ║ AI-POWERED PRODUCT MANAGEMENT ║ ╠════════════════════════════════════════════════════════════╣ ║ ║ ║ 🔸 ChatGPT ║ ║ └─ Roadmap Planning, User Story Generation ║ ║ ║ ║ 🔸 Productboard AI ║ ║ └─ Feature Prioritization, Roadmapping ║ ║ ║ ║ 🔸 Notion AI ║ ║ └─ Documentation, Sprint Notes, Knowledge Base ║ ║ ║ ║ 🔸 Otter.ai ║ ║ └─ Meeting Transcription, Notes Automation ║ ║ ║ ║ 🔸 Miro AI ║ ║ └─ Brainstorming, Whiteboarding, Ideation ║ ║ ║ ║ 🔸 Gamma.app ║ ║ └─ AI-Generated Presentations, Decks ║ ║ ║ ╚════════════════════════════════════════════════════════════╝
-
-Code
-
-### 📚 **Training & Soft Skills AI Tools**
-
-╔════════════════════════════════════════════════════════════╗ ║ AI FOR TRAINING & SOFT SKILLS DELIVERY ║ ╠════════════════════════════════════════════════════════════╣ ║ ║ ║ 🎓 ChatGPT ║ ║ └─ Curriculum Design, Quiz Generation ║ ║ ║ ║ 🎓 Canva AI ║ ║ └─ Training Material Design, Visual Content ║ ║ ║ ║ 🎓 Tome.app ║ ║ └─ AI-Powered Training Decks & Presentations ║ ║ ║ ║ 🎓 Quillbot ║ ║ └─ Content Refinement, Paraphrasing ║ ║ ║ ║ 🎓 ElevenLabs ║ ║ └─ Voice-Based Learning Content Generation ║ ║ ║ ║ 🎓 Mentimeter ║ ║ └─ Interactive AI-Assisted Training Sessions ║ ║ ║ ╚════════════════════════════════════════════════════════════╝
-
-Code
-
-### 🌐 **General AI Tools Proficiency**
 
 <div align="center">
 
@@ -116,11 +146,7 @@ Code
 ![Claude AI](https://img.shields.io/badge/Claude%20AI-8B4513?style=for-the-badge&logo=anthropic&logoColor=white)
 ![Google Gemini](https://img.shields.io/badge/Google%20Gemini-4285F4?style=for-the-badge&logo=google&logoColor=white)
 ![GitHub Copilot](https://img.shields.io/badge/GitHub%20Copilot-000000?style=for-the-badge&logo=github&logoColor=white)
-
-![Grammarly](https://img.shields.io/badge/Grammarly-15C550?style=for-the-badge&logo=grammarly&logoColor=white)
 ![Perplexity AI](https://img.shields.io/badge/Perplexity%20AI-000000?style=for-the-badge&logo=perplexity&logoColor=white)
-![Midjourney](https://img.shields.io/badge/Midjourney-9C3493?style=for-the-badge&logo=midjourney&logoColor=white)
-![Microsoft Copilot](https://img.shields.io/badge/Microsoft%20Copilot-00A4EF?style=for-the-badge&logo=microsoft&logoColor=white)
 
 </div>
 
@@ -128,76 +154,53 @@ Code
 
 ## 🏆 CERTIFICATIONS & ACHIEVEMENTS
 
-<div align="center">
-
 | **Certification** | **Issuer** | **Date** | **ID** |
 |:---|:---|:---:|:---|
-| 🥇 Technical Product Management | Skillsoft | Jan 2026 | 171919496 |
-| 🤖 AI & Machine Learning (Basic) | VOIS | Nov 2022 | KF3CD0rr7G |
-| 💻 HTML, CSS, JavaScript & Communication Bootcamp | TWD | Sep 2022 | — |
-| ⚛️ React Bootcamp | Techpathshala | Jul 2023 | — |
-| ☁️ AWS Academy Cloud Foundations Graduate | AWS | Jan 2023 | — |
-
-</div>
+| Technical Product Management | Skillsoft | Jan 2026 | 171919496 |
+| AI & Machine Learning (Basic) | VOIS | Nov 2022 | KF3CD0rr7G |
+| HTML, CSS, JavaScript & Communication Bootcamp | TWD | Sep 2022 | — |
+| React Bootcamp | Techpathshala | Jul 2023 | — |
+| AWS Academy Cloud Foundations Graduate | AWS | Jan 2023 | — |
 
 ---
 
 ## 🎓 EDUCATION
 
-┌─────────────────────────────────────────────────────────┐ │ Bachelor of Engineering (BE) - Computer Science │ │ Savitribai Phule Pune University │ │ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ │ │ │ │ HSC - Science │ │ R. R. Shinde & Sadhana Jr College │ │ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ │ │ │ │ SSC │ │ Sadhana English Medium School │ └─────────────────────────────────────────────────────────┘
-
-Code
+- **Bachelor of Engineering (BE) – Computer Science**  
+  Savitribai Phule Pune University
+- **HSC – Science**  
+  R. R. Shinde & Sadhana Jr College
+- **SSC**  
+  Sadhana English Medium School
 
 ---
 
 ## 🌈 SOFT SKILLS & LEADERSHIP
 
-╔═══════════════════════════════════════════════════════════════╗ ║ PROFESSIONAL COMPETENCIES ║ ╠═══════════════════════════════════════════════════════════════╣ ║ ║ ║ 💼 LEADERSHIP & MANAGEMENT ║ ║ ✓ Team Leadership ✓ Cross-functional Alignment ║ ║ ✓ Stakeholder Management ✓ Operations Optimization ║ ║ ║ ║ 🎯 STRATEGIC THINKING ║ ║ ✓ Business Impact Analysis ✓ Product Strategy ║ ║ ✓ Problem Solving ✓ Process Improvement ║ ║ ║ ║ 🗣️ COMMUNICATION & SOFT SKILLS ║ ║ ✓ Presentation Skills ✓ Confidence Building ║ ║ ✓ Communication Mastery ✓ Professional Etiquette ║ ║ ✓ Interpersonal Skills ✓ Personality Development ║ ║ ║ ║ 📚 TRAINING & MENTORING ║ ║ ✓ Curriculum Design ✓ Hands-on Training Delivery ║ ║ ✓ 5000+ Professionals Trained ║ ║ ✓ Capacity Building ✓ Skill Development ║ ║ ║ ╚═══════════════════════════════════════════════════════════════╝
-
-Code
+- Leadership and team management
+- Cross-functional alignment
+- Stakeholder management
+- Operations optimization
+- Strategic thinking and business impact analysis
+- Problem solving and process improvement
+- Presentation and communication skills
+- Confidence building and professional etiquette
+- Curriculum design and hands-on training delivery
+- Interview preparation and personality development
+- Managing 5000+ students and professionals
 
 ---
 
 ## 📊 KEY ACHIEVEMENTS
 
-<div align="center">
-
 | Metric | Achievement |
 |:---:|:---|
-| 👥 **Training Impact** | **5000+** Students & Professionals Trained |
-| 🎯 **Leadership** | Successfully managed **cross-functional teams** |
-| 🚀 **Product Delivery** | Led **multiple product initiatives** from ideation to launch |
-| 💻 **Technical Expertise** | Mastered **10+ technologies** |
-| 🏆 **Recognition** | Recognized by **SkillEcted** for excellence in operations |
-| 📈 **Career Growth** | **3+ years** in tech & operations leadership |
-
-</div>
-
----
-
-## 🎯 AREAS OF EXPERTISE
-
-┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓ ┃ PRODUCT MANAGEMENT ┃ ┣━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┫ ┃ • Product Strategy & Roadmapping ┃ ┃ • User Story Creation & Prioritization ┃ ┃ • Stakeholder Alignment & Communication ┃ ┃ • Feature Definition & Requirements ┃ ┃ • Go-to-Market Strategy ┃ ┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
-
-┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓ ┃ SOFTWARE DEVELOPMENT & ENGINEERING ┃ ┣━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┫ ┃ • Full-Stack Web Development ┃ ┃ • Arduino & IoT Solutions ┃ ┃ • Automation & Scripting ┃ ┃ • API Design & Integration ┃ ┃ • System Architecture ┃ ┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
-
-┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓ ┃ QUALITY ASSURANCE & TESTING ┃ ┣━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┫ ┃ • Test Planning & Strategy ┃ ┃ • Test Case Design & Documentation ┃ ┃ • Manual & Automated Testing ┃ ┃ • Defect Management & Tracking ┃ ┃ • Quality Assurance Processes ┃ ┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
-
-┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓ ┃ TRAINING & MENTORING ┃ ┣━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┫ ┃ • Technical Training Delivery ┃ ┃ • Soft Skills Development Programs ┃ ┃ • Leadership & Personality Development ┃ ┃ • Curriculum Design & Content Creation ┃ ┃ • Large-Scale Training Operations ┃ ┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
-
-Code
-
----
-
-## 🚀 WHAT I'M PASSIONATE ABOUT
-
-<div align="center">
-
-💡 Building User-Centric Solutions ↓ 🎯 Driving Product Innovation ↓ 👥 Mentoring & Empowering Teams ↓ 🤖 Leveraging AI for Excellence ↓ 📈 Creating Business Impact
-
-Code
-
-</div>
+| 👥 **Training Impact** | **5000+** students and professionals trained |
+| 🎯 **Leadership** | Managed cross-functional teams |
+| 🚀 **Product Delivery** | Led product initiatives from ideation to launch |
+| 💻 **Technical Expertise** | Mastered 10+ technologies |
+| 🏆 **Operations** | Built experience across consulting, training and operations |
+| 📈 **Career Growth** | Advanced from cloud engineering to executive leadership |
 
 ---
 
@@ -206,11 +209,11 @@ Code
 <div align="center">
 
 **I'm interested in:**
-- 🏢 Product Management & Strategy Roles
-- 💼 Software Consulting Opportunities
-- 🎓 Training & Mentoring Programs
-- 🤝 Tech Community Collaboration
-- 🚀 Innovation & Startup Projects
+- 🏢 Leadership and operations roles
+- 💼 Product management and software consulting
+- 🎓 Training and mentoring programs
+- 🤝 Tech community collaboration
+- 🚀 Innovation and startup projects
 
 **Let's connect and create something amazing together!**
 
@@ -222,8 +225,8 @@ Code
 
 <div align="center">
 
-![GitHub followers](https://img.shields.io/github/followers/focsmmake?style=social)
-![GitHub User's stars](https://img.shields.io/github/stars/focsmmake?style=social)
+![GitHub followers](https://img.shields.io/github/followers/focsm?style=social)
+![GitHub User's stars](https://img.shields.io/github/stars/focsm?style=social)
 
 </div>
 
@@ -232,9 +235,6 @@ Code
 <div align="center">
 
 ### 🌟 **"Building solutions, mentoring minds, and driving impact through technology and leadership."** 🌟
-
-
----
 
 <img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="60"> <b>Thanks for visiting my profile!</b>
 
